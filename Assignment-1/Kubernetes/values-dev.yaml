@@ -1,0 +1,6 @@
+deployment:
+  imageURL: url/tummoc/booking
+  imageVersion: 1.0.0
+hpa:
+  maxReplicas: 10
+  utilisation: 75

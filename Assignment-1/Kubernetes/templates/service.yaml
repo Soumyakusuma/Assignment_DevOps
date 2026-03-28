@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: booking
+  namespace: tummoc
+  labels:
+    component: booking
+    project: tummoc
+    tier: app
+spec:
+  selector:
+    component: booking
+    project: tummoc
+    tier: app
+  ports:
+  - protocol: TCP
+    port: 8080 
+    targetPort: 8080 

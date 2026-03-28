@@ -1,0 +1,5 @@
+apiVersion: v2
+name: booking
+version: 1.0.0 
+description: booking helm chart description
+appVersion: v1 

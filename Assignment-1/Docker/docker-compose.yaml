@@ -1,0 +1,10 @@
+networks:
+  default:
+    driver: bridge
+    name: tummoc
+services:
+  booking:
+    container_name: booking
+    ports:
+      - "3000:3000"
+  
